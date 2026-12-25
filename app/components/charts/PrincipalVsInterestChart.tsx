@@ -53,14 +53,14 @@ const PrincipalVsInterestChart: React.FC<PrincipalVsInterestChartDataProps> = ({
     <div>
       <div className="mb-4">
         <div className="flex items-center space-x-2">
-          <div className="relative">
+          <div className="relative min-w-0">
             <Plus className="h-5 w-5 text-orange-500 dark:text-orange-400 absolute left-3 top-1/2 transform -translate-y-1/2" />
             <input
               type="number"
               value={newExtraPayment}
               onChange={(e) => setNewExtraPayment(e.target.value)}
               placeholder="Extra Monthly Payment"
-              className="pl-10 pr-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full pl-10 pr-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-orange-500"
               step={10}
             />
           </div>

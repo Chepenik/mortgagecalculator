@@ -11,6 +11,7 @@ interface MortgageSummaryProps {
   totalMonthlyPayment: number;
   totalInterest: number;
   totalCostOfOwnership: number;
+  loanTermYears: number;
   downPayment: number;
   homePrice: number;
   additionalCosts: AdditionalCost[];
@@ -22,6 +23,7 @@ const MortgageSummary: React.FC<MortgageSummaryProps> = ({
   totalMonthlyPayment,
   totalInterest,
   totalCostOfOwnership,
+  loanTermYears,
   downPayment,
   homePrice,
   additionalCosts
@@ -62,7 +64,7 @@ const MortgageSummary: React.FC<MortgageSummaryProps> = ({
         Total Amount Paid not including down payment: {formatCurrency(principal + totalInterest)}
       </p>
       <p className="mb-2 text-gray-700 dark:text-gray-300">
-        Total Cost of Ownership Over 30 years: {formatCurrency(totalCostOfOwnership)}
+        Total Cost of Ownership Over {Number(loanTermYears.toFixed(1))} years: {formatCurrency(totalCostOfOwnership)}
       </p>
       {additionalCosts.length > 0 && (
         <div className="mt-4">
@@ -78,6 +80,9 @@ const MortgageSummary: React.FC<MortgageSummaryProps> = ({
           </ul>
         </div>
       )}
+      <p className="mt-4 text-sm text-gray-600 dark:text-gray-400">
+        Estimates only, not financial advice.
+      </p>
     </div>
   );
 };

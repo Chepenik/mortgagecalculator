@@ -5,7 +5,7 @@ import { Heart, BookOpen, CreditCard } from "lucide-react";
 
 const SupportSection: React.FC = () => {
   return (
-    <section className="py-16 px-4 bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 border-t border-orange-500/20">
+    <section className="overflow-hidden py-16 px-4 bg-gradient-to-b from-gray-900 via-gray-800 to-gray-900 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 border-t border-orange-500/20">
       <div className="max-w-5xl mx-auto">
         <motion.div
           initial={{ opacity: 0 }}
