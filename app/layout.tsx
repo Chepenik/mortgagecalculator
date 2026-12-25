@@ -2,23 +2,24 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import './globals.css';
 import { ThemeProvider } from "next-themes";
+import { SITE_URL } from "./site";
 
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Sound Money Mortgage | Free Bitcoin-Integrated Mortgage Calculator',
-  description: 'Sound Money Mortgage - The elite free mortgage calculator with Bitcoin insights, amortization schedules, payment breakdowns, and advanced financial visualizations. Make smarter home financing decisions aligned with sound money principles.',
-  keywords: 'mortgage calculator, bitcoin mortgage, sound money, free mortgage calculator, best mortgage calculator, loan calculator, amortization schedule, monthly payment calculator, mortgage payment calculator, home loan calculator, interest calculator, financial planning, bitcoin',
-  authors: [{ name: 'Conor Chepenik', url: 'https://soundmoneymortgage.com' }],
+  title: 'Mortgage vs Bitcoin Calculator | Sound Money Mortgage',
+  description: 'Free mortgage calculator with amortization, extra payments and equity charts. Compare buying a home with putting the down payment into Bitcoin.',
+  keywords: 'mortgage calculator, mortgage vs bitcoin, bitcoin mortgage calculator, sound money, free mortgage calculator, loan calculator, amortization schedule, monthly payment calculator, mortgage payment calculator, home loan calculator, interest calculator, financial planning, bitcoin',
+  authors: [{ name: 'Conor Chepenik', url: 'https://www.binmucker.com' }],
   creator: 'Conor Chepenik',
-  metadataBase: new URL('https://soundmoneymortgage.com'),
+  metadataBase: new URL(SITE_URL),
   alternates: {
-    canonical: 'https://soundmoneymortgage.com',
+    canonical: '/',
   },
   openGraph: {
-    title: 'Sound Money Mortgage | Elite Home Loan Analysis',
-    description: 'Calculate mortgage payments with Bitcoin insights. Visualize amortization, compare scenarios, and make smarter financial decisions with Sound Money Mortgage.',
-    url: 'https://soundmoneymortgage.com',
+    title: 'Mortgage vs Bitcoin Calculator | Sound Money Mortgage',
+    description: 'Work out your mortgage payment, see the full amortization, and compare home equity with holding the down payment in Bitcoin.',
+    url: '/',
     siteName: 'Sound Money Mortgage',
     type: 'website',
     locale: 'en_US',
@@ -33,8 +34,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sound Money Mortgage | Bitcoin-Integrated Calculator',
-    description: 'The elite free mortgage calculator with Bitcoin insights and advanced financial analysis',
+    title: 'Mortgage vs Bitcoin Calculator | Sound Money Mortgage',
+    description: 'Work out your mortgage payment and compare home equity with holding the down payment in Bitcoin.',
     creator: '@conorchepenik',
     images: ['https://i.nostr.build/FJegWmejLseJPFC6.png'],
   },
@@ -49,9 +50,6 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  verification: {
-    google: 'google-site-verification-code',
-  },
 };
 
 export default function RootLayout({
@@ -63,18 +61,13 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     name: 'Sound Money Mortgage',
-    description: 'Elite free mortgage calculator with Bitcoin insights, amortization schedules, payment analysis, and financial visualizations',
-    url: 'https://soundmoneymortgage.com',
+    description: 'Free mortgage calculator with amortization schedules, payment breakdowns, equity charts and a Bitcoin comparison',
+    url: SITE_URL,
     applicationCategory: 'FinanceApplication',
     offers: {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'USD',
-    },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '5',
-      ratingCount: '100',
     },
   };
 

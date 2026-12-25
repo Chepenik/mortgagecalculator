@@ -16,9 +16,9 @@ const Header = () => {
     return (
       <header className="flex justify-between items-center mb-8 pb-6 border-b-2 border-orange-200 dark:border-orange-500/30">
         <div className="flex items-center gap-2">
-          <span className="text-3xl sm:text-4xl font-black bg-gradient-to-r from-orange-600 to-red-600 dark:from-orange-400 dark:to-red-400 bg-clip-text text-transparent">
+          <h1 className="text-3xl sm:text-4xl font-black bg-gradient-to-r from-orange-600 to-red-600 dark:from-orange-400 dark:to-red-400 bg-clip-text text-transparent">
             Sound Money Mortgage
-          </span>
+          </h1>
           <span className="text-3xl sm:text-4xl font-black text-orange-600 dark:text-orange-400">₿</span>
         </div>
         <div className="w-10 h-10"></div>
@@ -29,9 +29,9 @@ const Header = () => {
   return (
     <header className="flex justify-between items-center mb-8 pb-6 border-b-2 border-orange-200 dark:border-orange-500/30">
       <div className="flex items-center gap-2">
-        <span className="text-3xl sm:text-4xl font-black bg-gradient-to-r from-orange-600 to-red-600 dark:from-orange-400 dark:to-red-400 bg-clip-text text-transparent">
+        <h1 className="text-3xl sm:text-4xl font-black bg-gradient-to-r from-orange-600 to-red-600 dark:from-orange-400 dark:to-red-400 bg-clip-text text-transparent">
           Sound Money Mortgage
-        </span>
+        </h1>
         <span className="text-3xl sm:text-4xl font-black text-orange-600 dark:text-orange-400 animate-pulse">₿</span>
       </div>
       <button

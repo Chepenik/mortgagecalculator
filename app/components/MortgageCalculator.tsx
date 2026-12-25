@@ -274,6 +274,7 @@ const MortgageCalculator: React.FC = () => {
           totalMonthlyPayment={calculationResult.totalMonthlyPayment}
           totalInterest={calculationResult.totalInterest}
           totalCostOfOwnership={calculationResult.totalCostOfOwnership}
+          loanTermYears={calculationResult.actualLoanTermYears}
           downPayment={calculationResult.downPayment}
           homePrice={mortgageData.homePrice}
           additionalCosts={mortgageData.additionalCosts}

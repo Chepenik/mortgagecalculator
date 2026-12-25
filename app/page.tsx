@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import LoadingSpinner from "./components/LoadingSpinner";
 import SupportSection from "./components/SupportSection";
+import { SITE_URL } from "./site";
 
 const MortgageCalculator = lazy(() => import("./components/MortgageCalculator"));
 
@@ -46,7 +47,7 @@ export default function Home() {
               '@type': 'ListItem',
               position: 1,
               name: 'Home',
-              item: 'https://soundmoneymortgage.com',
+              item: SITE_URL,
             },
           ],
         })}

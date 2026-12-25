@@ -13,7 +13,7 @@ User-agent: Slurp
 Allow: /
 
 # Sitemap location
-Sitemap: https://mortgagecalculator.replit.dev/sitemap.xml
+Sitemap: https://mortgagecalculator-kappa.vercel.app/sitemap.xml
 
 # Crawl delay (optional - 1 second)
 Crawl-delay: 1
